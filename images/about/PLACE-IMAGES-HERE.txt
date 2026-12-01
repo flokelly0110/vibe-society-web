@@ -1,0 +1,16 @@
+VIBE SOCIETY — ABOUT GROUP IMAGE SLOT
+
+Add 1 authorised group photograph to this folder:
+
+  club-group.jpg
+
+Recommended direction:
+  - classy, elegant and vibrant
+  - young people together, with all genders represented
+  - formal or smart-casual styling that reflects the Vibe Society identity
+  - a Kenyan / Chuka University setting where possible
+  - landscape, approximately 1000 × 850 px, JPEG
+
+Do not rename it. The About Us page loads this exact file first.
+An elegant group portrait is shown as a stock preview until the official photo is added.
+Replace it later by overwriting the same file — no HTML change is needed.

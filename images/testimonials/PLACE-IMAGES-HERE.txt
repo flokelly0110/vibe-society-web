@@ -1,0 +1,30 @@
+VIBE SOCIETY — TESTIMONIAL IDENTITY PHOTOS
+
+Four reviewer identity-photo slots are used by the website:
+
+  portrait-01.jpg
+  portrait-02.jpg
+  portrait-03.jpg
+  portrait-04.jpg
+
+Replace each empty .jpg file with an authorised portrait photograph using the
+exact same filename. Use a passport-style head-and-shoulders photograph,
+roughly 260 × 320 px or larger, facing the camera.
+
+How the files are used:
+1. The browser tries the local .jpg photograph first.
+2. While the local photograph is missing, it loads a real photographic preview
+   from Pexels (internet connection required).
+3. If that preview cannot load, the bundled local .svg portrait is shown.
+4. If all image options fail, the member's initials are shown.
+
+The .svg files are fallback illustrations, not official member photographs:
+
+  portrait-01.svg
+  portrait-02.svg
+  portrait-03.svg
+  portrait-04.svg
+
+Keep this whole images/testimonials/ folder inside the project when creating
+the ZIP. Member-submitted reviews do not include a photo upload, so they display
+initials automatically.

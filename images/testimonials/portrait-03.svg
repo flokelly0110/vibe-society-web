@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 340" role="img" aria-labelledby="t3">
+  <title id="t3">Illustrated passport-style portrait of a smiling young woman</title>
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6d28d9"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="shirt3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f472b6"/>
+      <stop offset="1" stop-color="#9d174d"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="340" fill="url(#bg3)"/>
+  <circle cx="248" cy="66" r="50" fill="#c084fc" opacity=".22"/>
+  <circle cx="44" cy="276" r="52" fill="#f9a8d4" opacity=".12"/>
+  <path d="M16 325c0-65 55-101 134-101s134 36 134 101v15H16z" fill="url(#shirt3)"/>
+  <path d="M112 208h76v55c0 18-76 18-76 0z" fill="#6f3b25"/>
+  <ellipse cx="150" cy="155" rx="80" ry="94" fill="#7d452b"/>
+  <ellipse cx="150" cy="145" rx="74" ry="85" fill="#a4633e"/>
+  <path d="M73 154c-5-65 25-103 78-103 53 0 83 38 77 103-13-23-30-33-47-37-19 16-48 23-78 23-13 0-22 4-30 14z" fill="#1c1010"/>
+  <path d="M80 115c4-36 29-60 70-60 42 0 68 23 72 61-16-16-35-25-55-27-33 15-62 21-87 26z" fill="#2b1815"/>
+  <path d="M74 161c0 25-9 47-3 62 5 13 14 17 22 15l2-10c-11-17-11-43-8-64zM226 161c0 25 9 47 3 62-5 13-14 17-22 15l-2-10c11-17 11-43 8-64z" fill="#1c1010"/>
+  <path d="M108 139c7-4 17-4 23 0M171 139c7-4 17-4 23 0" fill="none" stroke="#26140f" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="121" cy="159" rx="7" ry="8" fill="#24140f"/>
+  <ellipse cx="180" cy="159" rx="7" ry="8" fill="#24140f"/>
+  <circle cx="123" cy="157" r="2.2" fill="#fff"/><circle cx="182" cy="157" r="2.2" fill="#fff"/>
+  <path d="M149 162c-2 10-2 18 3 22 3 2 7 1 9 0" fill="none" stroke="#8a4d2e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M123 204c14 17 41 18 55 0-2 18-12 28-28 28-15 0-25-10-27-28z" fill="#78332d"/>
+  <path d="M133 211c11 9 24 9 35 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="76" cy="176" r="8" fill="#f9a8d4"/><circle cx="224" cy="176" r="8" fill="#f9a8d4"/>
+  <rect x="14" y="14" width="272" height="312" rx="18" fill="none" stroke="#f0abfc" stroke-opacity=".4" stroke-width="2"/>
+</svg>

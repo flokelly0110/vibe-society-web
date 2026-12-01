@@ -1,0 +1,10 @@
+VIBE SOCIETY — HOME IMAGE SLOT
+
+Add 1 authorised club photograph to this folder:
+
+  hero.jpg
+
+Recommended: portrait orientation, 900 × 1050 px, JPEG.
+Use: homepage hero.
+Do not rename it. The website loads this exact file first and falls back to a stock preview only while it is absent.
+Replace the image later by overwriting the same file.

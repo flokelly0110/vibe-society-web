@@ -1,0 +1,27 @@
+VIBE SOCIETY — ACTIVITY IMAGES (6 SLOTS)
+
+Add authorised photos with these exact lowercase filenames:
+
+  hiking.jpg
+  swimming.jpg
+  charity.jpg
+  team-building.jpg
+  social-events.jpg
+  networking.jpg
+
+Recommended direction — young people only, current and modern:
+  hiking.jpg         A real hike on a scenic trail, with young people walking together.
+  swimming.jpg       A wide view capturing the whole swimming pool and its background,
+                     with several young people swimming in the water. Show floaters for
+                     members who cannot swim.
+  charity.jpg        A queue of vulnerable families receiving food and essential
+                     supplies from young volunteers at an outdoor community outreach.
+  team-building.jpg  A fun tug-of-war with a bright, energetic outdoor background.
+  social-events.jpg  Young people together at a modern venue with a large screen,
+                     restaurant or gaming setup in the background.
+  networking.jpg     University students talking and networking together, ideally
+                     with company mentors or professional representatives alongside.
+
+JPEG, landscape/crop-friendly, approximately 1200 × 800 px.
+Do not rename the files. The website uses these images on both Home and Activities.
+Replace a photograph later by overwriting the same filename.

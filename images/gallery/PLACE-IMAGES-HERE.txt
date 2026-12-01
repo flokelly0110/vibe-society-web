@@ -1,0 +1,13 @@
+VIBE SOCIETY — RESERVED GALLERY IMAGES (5 SLOTS)
+
+Add authorised club photographs with these exact filenames:
+
+  activity-01.jpg
+  activity-02.jpg
+  activity-03.jpg
+  activity-04.jpg
+  activity-05.jpg
+
+JPEG, re-usable for crops, approximately 1200 × 1000 px.
+Do not rename them. They are displayed in the optional "Club moments" gallery on About Us.
+Replace a photograph later by overwriting the same filename.
